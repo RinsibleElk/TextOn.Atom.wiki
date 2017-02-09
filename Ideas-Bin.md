@@ -26,7 +26,7 @@ This is the important bit. We'd want a new Pane, that has some uber clever Javas
 
 ## General refactor
 
-Can I remove dependency on Ionide Atom Helpers as I'm not using much of it? Can I get the Funscript.Typescript.* stuff more safely? Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
+Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
 
 ## Batch mode
 
