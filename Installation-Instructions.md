@@ -12,7 +12,7 @@
 
 - Get the above dependencies all sorted
 - Either copy the package directory directly to .atom/packages/texton or create a symbolic link to where you put the package
-- Put the binaries somewhere on your local hard drive - remember this location say /Users/<me>/Documents/TextOn.Atom/bin
+- Put the binaries somewhere on your local hard drive - remember this location say /Users/Blah/Documents/TextOn.Atom/bin
 - Open a Terminal and run 'which mono' - remember this location say /usr/bin/mono
-- In Atom, open TextOn:Settings and configure the MonoPath (/usr/bin) and the TextOnPath (/Users/<me>/Documents/TextOn.Atom/bin)
+- In Atom, open TextOn:Settings and configure the MonoPath (/usr/bin) and the TextOnPath (/Users/Blah/Documents/TextOn.Atom/bin)
 - Run Window:Reload
