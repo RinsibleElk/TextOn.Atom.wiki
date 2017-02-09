@@ -16,3 +16,4 @@
 - Open a Terminal and run 'which mono' - remember this location say /usr/bin/mono
 - In Atom, open TextOn:Settings and configure the MonoPath (/usr/bin) and the TextOnPath (/Users/Blah/Documents/TextOn.Atom/bin)
 - Run Window:Reload
+- Make a new project directory somewhere where you want to write scripts, and make sure your files are called XXX.texton.
