@@ -40,3 +40,13 @@ At the moment everything is single file really, and TextOn loads included files 
 
 How about a pane with a read-only tree view of the project, and clicking on lines takes you to them?
 
+## Stats
+
+We could collect stats either automatically or on-demand (not sure). I think we were thinking about max, min, and typical of:
+- Character count
+- Word count
+- Sentence count.
+
+We can do this per function, as that is a useful intermediate result anyway.
+
+The main question is what we do about variables and attributes when we do stats...
