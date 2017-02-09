@@ -10,6 +10,8 @@ We probably want these but what should they contain?
 
 Atom provides some autocomplete functionality out of the box, but we could supplement it a bit based on context.
 
+- A bit of playing proves that this is fairly gash out of the box, so it's a definite must have, particularly for multi-file stuff.
+
 ## Go to definition
 
 With a keybinding (and possibly a context menu? is that a thing here?) we could go to definition of variables, attributes and functions.
@@ -24,7 +26,7 @@ This is the important bit. We'd want a new Pane, that has some uber clever Javas
 
 ## General refactor
 
-Can I remove dependency on Ionide Atom Helpers? Can I get the Funscript.Typescript.* stuff more safely? Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
+Can I remove dependency on Ionide Atom Helpers as I'm not using much of it? Can I get the Funscript.Typescript.* stuff more safely? Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
 
 ## Batch mode
 
@@ -32,4 +34,9 @@ Effectively, you can run once to compile the template, and generate the format o
 
 ## Caching on files
 
-At the moment everything is single file really, and TextOn loads included files directly, but uses a service called a file resolver to do this. Technically, what would be better is if TextOn.Atom implemented an unbearable clever file resolver that remembers what _Atom_ thinks the current lines are for each file. It could go a step further and lint files that reference the currently edited file. Then I could see if I can figure out how to extend linter to mark dodgy files in the tree view. Someone's got to have made that extension surely?
+At the moment everything is single file really, and TextOn loads included files directly, but uses a service called a file resolver to do this. Technically, what would be better is if TextOn.Atom implemented a clever file resolver that remembers what _Atom_ thinks the current lines are for each file (ie before the user saves). It could go a step further and lint files that reference the currently edited file. Perhaps I should basically only do project based linting. Then I could see if I can figure out how to extend linter to mark dodgy files in the tree view. Someone's got to have made that extension surely? Has anyone done a cheeky linter add-on to show errors in tree view? Seems an obvious one.
+
+## Project tree view
+
+How about a pane with a read-only tree view of the project, and clicking on lines takes you to them?
+
