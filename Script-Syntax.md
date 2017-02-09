@@ -88,3 +88,11 @@ Examples:
     @seq {
         Some text here.
     } [%Foo = "Bar"]
+
+## @var (@free)
+
+To use a variable replacement in the text you need to declare it, and tell TextOn.Atom what values are allowed to be used for that variable (or @free means that any value can be used). You can also provide some information to give to the user/yourself to help them decide how to set it.
+
+The most basic variable is:
+
+    @var @free $MyVariable = "I am a variable."
