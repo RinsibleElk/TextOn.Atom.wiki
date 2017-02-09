@@ -76,4 +76,13 @@ You can invoke another function from within this function by writing the functio
 
 ### [%AttValue = "Some value"]
 
-You can filter out sentences, or whole functions/seqs/choices/etc based on the value of an attribute that was defined earlier in the script.
+You can filter out sentences, or whole functions/seqs/choices/etc based on the value of an attribute that was defined earlier in the script. The condition goes after the end of the construct that you want to filter.
+
+Examples:
+
+    I only want to see this if gender is male. [%Gender = "Male"]
+    I don't want to see this if gender is male. [%Gender <> "Male"]
+    @SomeFunc [%SomeAtt = "1" && %SomeOtherAtt <> "Hello"]
+    @seq {
+        Some text here.
+    } [%Foo = "Bar"]
