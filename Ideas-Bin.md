@@ -1,7 +1,28 @@
-# Tooltips
+## Tooltips
 
 We probably want these but what should they contain?
 
 - variables and attributes - could just show a nicely formatted definition.
 - function - I was wondering about setting up attributes and variables with default values and running the generator 
-  - in fact we could do this for any definition line - not clear if that would be unbearable though 
+  - in fact we could do this for any definition line - not clear if that would be unbearable though
+
+## Autocomplete
+
+Atom provides some autocomplete functionality out of the box, but we could supplement it a bit based on context.
+
+## Go to definition
+
+With a keybinding (and possibly a context menu? is that a thing here?) we could go to definition of variables, attributes and functions.
+
+## Snippets
+
+Are there any snippets we could give that might be useful? Not sure if this would be useful at all, given users can very easily do common refactors like cut and paste some code into a new function or wrap code into choice blocks and so on?
+
+## Generation
+
+This is the important bit. We'd want a new Pane, that has some uber clever Javascript in it that can make a dynamic form to fill in, and then produces generated text below, with links back to the original project lines that generated each line of text. Loads to think of here, and this is by far most difficult feature, but a crucial one I think.
+
+## General refactor
+
+Can I remove dependency on Ionide Atom Helpers? Can I get the Funscript.Typescript.* stuff more safely? Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
+
