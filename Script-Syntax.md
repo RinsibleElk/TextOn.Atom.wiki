@@ -12,7 +12,7 @@ where "variables.texton" should be a relative path to another file (you can use 
 
 In effect all the lines in "variables.texton" are then inserted into your current working file.
 
-    Note: if you \#include the same file twice, the second is ignored.
+    Note: if you #include the same file twice, the second is ignored.
 
 ## @func
 
