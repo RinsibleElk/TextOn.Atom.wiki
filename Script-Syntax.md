@@ -1,0 +1,79 @@
+# Keywords
+
+## \#include
+
+\#include allows you to structure you projects into multiple files, potentially even reusing components.
+
+The syntax is:
+
+    #include "variables.texton"
+
+where "variables.texton" should be a relative path to another file (you can use ../../directory/file.texton etc, but do use forward slashes, even on windows).
+
+In effect all the lines in "variables.texton" are then inserted into your current working file.
+
+    Note: if you \#include the same file twice, the second is ignored.
+
+## @func
+
+@func allows you to define a "function". These form the building blocks of the text layout.
+
+The syntax is:
+
+    @func @MyFuncName {
+        My function contents here.
+    }
+
+Within a function, each line of raw text is considered to be a sentence for output.
+
+There are special constructs that can be used within functions to guide how the text will end up being generated.
+
+### @seq
+
+@seq stands for sequential. Each function is technically one of these itself. It just means that sentences will all be included in the output in order.
+
+    @seq {
+        This.
+        And this.
+    }
+
+will output:
+
+    This.  And this.
+
+### @choice
+
+Only one of the sentences will be included in the output. This will be decided based on a random choice.
+
+    @choice {
+        This.
+        Or this.
+    }
+
+will output:
+
+    Or this.
+
+(with 50% probability)
+
+### @break
+
+This will add a paragraph break in the text.
+
+### {|||}
+
+Within a sentence, you can also make random choices. For example:
+
+    Hello, {my name is|I am called|they call me} Elk.
+
+### $VarRef
+
+You can specify a variable substitution using the dollar syntax. The variable must be defined earlier in the script, ie before the function that it is referenced in. I'll explain how to define variables later.
+
+### @SomeOtherFunc
+
+You can invoke another function from within this function by writing the function's name instead of writing a sentence. The function must have been defined earlier in the script. Again, it's sort of equivalent to writing @seq {...... there, but less messy.
+
+### [%AttValue = "Some value"]
+
+You can filter out sentences, or whole functions/seqs/choices/etc based on the value of an attribute that was defined earlier in the script.
