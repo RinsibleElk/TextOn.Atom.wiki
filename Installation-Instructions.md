@@ -4,6 +4,7 @@
 - Mono
 - TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
 - Make sure you have the Node.js package manager (npm) installed.
+- Make sure you have the Atom package manager (apm) installed. This can be down using "Window: Install Shell Commands" from within the UI.
 - jquery (npm install jquery)
 - atom-space-pen-views (npm install atom-space-pen-views)
 - event-kit (npm install event-kit)
