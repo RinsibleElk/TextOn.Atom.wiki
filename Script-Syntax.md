@@ -96,3 +96,24 @@ To use a variable replacement in the text you need to declare it, and tell TextO
 The most basic variable is:
 
     @var @free $MyVariable = "I am a variable."
+
+You can also provide suggested values:
+
+    @var @free $City =
+        "Which city do you live in?"
+        {
+            "London"
+            "Berlin"
+        }
+
+If you remove the @free keyword, the variable becomes constrained and can then _only_ take one of its suggested values.
+
+Finally you can put conditions on suggested values. These may depend on other variables.
+
+    @var @free $City =
+        "Which city do you live in?"
+        {
+            "London" [$Country = "U.K."]
+            "Berlin" [$Country = "Germany"]
+        }
+
