@@ -28,6 +28,8 @@ Within a function, each line of raw text is considered to be a sentence for outp
 
 There are special constructs that can be used within functions to guide how the text will end up being generated.
 
+Every project must have a function called @main. TextOn.Atom will detect this function and that will set out the layout for the generated text.
+
 ### @seq
 
 @seq stands for sequential. Each function is technically one of these itself. It just means that sentences will all be included in the output in order.
