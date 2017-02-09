@@ -34,7 +34,7 @@ Effectively, you can run once to compile the template, and generate the format o
 
 ## Caching on files
 
-At the moment everything is single file really, and TextOn loads included files directly, but uses a service called a file resolver to do this. Technically, what would be better is if TextOn.Atom implemented a clever file resolver that remembers what _Atom_ thinks the current lines are for each file (ie before the user saves). It could go a step further and lint files that reference the currently edited file. Perhaps I should basically only do project based linting. Then I could see if I can figure out how to extend linter to mark dodgy files in the tree view. Someone's got to have made that extension surely? Has anyone done a cheeky linter add-on to show errors in tree view? Seems an obvious one.
+At the moment everything is single file really, and TextOn loads included files directly, but uses a service called a file resolver to do this. Technically, what would be better is if TextOn.Atom implemented a clever file resolver that remembers what *Atom* thinks the current lines are for each file (ie before the user saves). It could go a step further and lint files that reference the currently edited file. Perhaps I should basically only do project based linting. Then I could see if I can figure out how to extend linter to mark dodgy files in the tree view. Someone's got to have made that extension surely? Has anyone done a cheeky linter add-on to show errors in tree view? Seems an obvious one.
 
 ## Project tree view
 
