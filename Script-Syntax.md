@@ -89,7 +89,7 @@ Examples:
         Some text here.
     } [%Foo = "Bar"]
 
-## @var (@free)
+## @var (@free) $VarName =
 
 To use a variable replacement in the text you need to declare it, and tell TextOn.Atom what values are allowed to be used for that variable (or @free means that any value can be used). You can also provide some information to give to the user/yourself to help them decide how to set it.
 
@@ -108,12 +108,24 @@ You can also provide suggested values:
 
 If you remove the @free keyword, the variable becomes constrained and can then _only_ take one of its suggested values.
 
-Finally you can put conditions on suggested values. These may depend on other variables.
+Finally you can put conditions on suggested values. These may depend on other variables and on attributes.
 
     @var @free $City =
         "Which city do you live in?"
         {
             "London" [$Country = "U.K."]
-            "Berlin" [$Country = "Germany"]
+            "Berlin" [$Country = "Germany" && %Purpose = "Magazine"]
         }
 
+In later versions of TextOn, variable suggestions and constraints will be used to provide a nice experience for the user when generating texts from their scripts.
+
+## @att %AttName
+
+You must define an attribute before using it in conditions in the text and in variables. Attributes can only take one of a preset set of values (ie they cannot be "free" in the way that variables can be). As discussed earlier, these can be used to provide filtering on the text and on variable suggestions. You can have conditions on the values, but these may only depend on other (previously defined) attributes.
+
+    @att %Gender
+        {
+            "Male"
+            "Female"
+            "Attack helicopter"
+        }
