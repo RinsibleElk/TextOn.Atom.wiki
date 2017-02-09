@@ -50,3 +50,7 @@ We could collect stats either automatically or on-demand (not sure). I think we 
 We can do this per function, as that is a useful intermediate result anyway.
 
 The main question is what we do about variables and attributes when we do stats... and when and where and how does the user want to see them?
+
+## Generate variable/attribute.
+
+Suppose you have a syntax error and you actually do want that variable. Or you've copy-pasted some text in and it had variables in it. You could highlight a variable and do some command or something and it makes the variable for you?
