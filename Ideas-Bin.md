@@ -26,3 +26,7 @@ This is the important bit. We'd want a new Pane, that has some uber clever Javas
 
 Can I remove dependency on Ionide Atom Helpers? Can I get the Funscript.Typescript.* stuff more safely? Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
 
+## Batch mode
+
+Effectively, you can run once to compile the template, and generate the format of the CSON inputs required for batch generation, then you can prepare a CSON generation file to actually do the generations, possibly farming out generated text into separate files.
+
