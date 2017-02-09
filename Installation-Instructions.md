@@ -4,8 +4,8 @@
 - Mono
 - TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
 - jquery (npm install jquery)
-- atom-space-pen-views (npm install jquery)
-- event-kit (npm install jquery)
+- atom-space-pen-views (npm install atom-space-pen-views)
+- event-kit (npm install event-kit)
 - linter (apm install linter)
 
 # Setup
