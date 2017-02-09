@@ -30,3 +30,6 @@ Can I remove dependency on Ionide Atom Helpers? Can I get the Funscript.Typescri
 
 Effectively, you can run once to compile the template, and generate the format of the CSON inputs required for batch generation, then you can prepare a CSON generation file to actually do the generations, possibly farming out generated text into separate files.
 
+## Caching on files
+
+At the moment everything is single file really, and TextOn loads included files directly, but uses a service called a file resolver to do this. Technically, what would be better is if TextOn.Atom implemented an unbearable clever file resolver that remembers what _Atom_ thinks the current lines are for each file. It could go a step further and lint files that reference the currently edited file. Then I could see if I can figure out how to extend linter to mark dodgy files in the tree view. Someone's got to have made that extension surely?
