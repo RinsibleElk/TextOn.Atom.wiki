@@ -1,18 +1,18 @@
 # Prerequisites
 
-Atom
-Mono
-TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
-jquery (npm install jquery)
-atom-space-pen-views (npm install jquery)
-event-kit (npm install jquery)
-linter (apm install linter)
+- Atom
+- Mono
+- TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
+- jquery (npm install jquery)
+- atom-space-pen-views (npm install jquery)
+- event-kit (npm install jquery)
+- linter (apm install linter)
 
 # Setup
 
-After the above installations:
-Either copy the package directory directly to .atom/packages/texton or create a symbolic link to where you put the package
-Put the binaries somewhere on your local hard drive - remember this location say /Users/<me>/Documents/TextOn.Atom/bin
-Open a Terminal and run 'which mono' - remember this location say /usr/bin/mono
-In Atom, open TextOn:Settings and configure the MonoPath (/usr/bin) and the TextOnPath (/Users/<me>/Documents/TextOn.Atom/bin)
-Run Window:Reload
+- Get the above dependencies all sorted
+- Either copy the package directory directly to .atom/packages/texton or create a symbolic link to where you put the package
+- Put the binaries somewhere on your local hard drive - remember this location say /Users/<me>/Documents/TextOn.Atom/bin
+- Open a Terminal and run 'which mono' - remember this location say /usr/bin/mono
+- In Atom, open TextOn:Settings and configure the MonoPath (/usr/bin) and the TextOnPath (/Users/<me>/Documents/TextOn.Atom/bin)
+- Run Window:Reload
