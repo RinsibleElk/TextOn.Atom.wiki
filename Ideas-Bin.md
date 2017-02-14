@@ -24,6 +24,30 @@ Are there any snippets we could give that might be useful? Not sure if this woul
 
 This is the important bit. We'd want a new Pane, that has some uber clever Javascript in it that can make a dynamic form to fill in, and then produces generated text below, with links back to the original project lines that generated each line of text. Loads to think of here, and this is by far most difficult feature, but a crucial one I think.
 
+One possibility is we have four panes that interact as follows:
+
+### Attributes Pane
+
+For each attribute defined in the current open script, in order, we have drop down menus allowing the user to select a value. We could have colorizations recoloring filtered-out lines in the text to grey. There would be a reset button, but otherwise once you've selected a value, you move on to the next attribute.
+
+### Variables Pane
+
+Similar to the Attributes Pane, but with variables, and free variables would be represented with combo boxes or text boxes as appropriate. Once you've finished defining the variables, a Generate button appears...
+
+### Output Pane
+
+Generated text is output in this pane. Somehow (Alt?) we allow users to click back to the line in the script that led to the generation of that sentence.
+
+### Stats Pane
+
+Updates with statistics for generation based on the settings in each of the three other panes. For example:
+
+| | Max | Min | Ave | Current |
+|:-:|:-:|:-:|:-:|:-:|
+| Characters | 1016 | 952 | 979 | 986 |
+| Words | 242 | 201 | 212 | 216 |
+| Sentences | 26 | 22 | 24 | 24 |
+
 ## General refactor
 
 Can I separate out into core libraries and multiple executables - eg TextOn.Core.dll, TextOn.DTO.dll, TextOn.Atom.exe, TextOn.exe. The DTO one would contain reflected definitions of the stuff that the js needs, and also compiles to ensure a consistent cross domain communication.
