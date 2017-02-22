@@ -27,3 +27,14 @@
   - Windows: .\TextOn.Atom.exe --template d:\Projects\TextOn\scripts\script.texton
   - Mac: mono TextOn.Atom.exe --template /Users/<username>/Projects/TextOn/scripts/script.texton
 - You can see the other options available by running with "--help". You can ignore the Server mode for now (this is used to provide services to Atom, it's not useful for humans).
+
+# Recommended Atom packages
+
+- minimap (useful for seeing your current document)
+- minimap-linter (shows error linting in the minimap)
+- navigate (useful for navigating around #includes)
+- multi-cursor (might be just a me thing - hold Alt down and you can indent multiple lines at once)
+
+# Other Atom tips
+
+- Highlight a bunch of text (multi line if you want) and then type just the '{' character. You'll see you just wrapped that whole block in the {} brackets that are an important construct in the TextOn language. Then you can write @seq/@choice in front, use multi-cursor to fix the indentation etc, voila. Useful for quick editing when you realised you need to make wholesale changes to the current template.
