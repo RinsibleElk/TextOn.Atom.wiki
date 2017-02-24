@@ -25,7 +25,7 @@
 - Now Atom should provide a reasonable environment to edit scripts in (there are more features to come - see Ideas Bin).
 - You can run the generator in a command line environment for now.
   - Windows: .\TextOn.Atom.exe --template d:\Projects\TextOn\scripts\script.texton
-  - Mac: mono TextOn.Atom.exe --template /Users/<username>/Projects/TextOn/scripts/script.texton
+  - Mac: mono TextOn.Atom.exe --template /Users/username/Projects/TextOn/scripts/script.texton
 - You can see the other options available by running with "--help". You can ignore the Server mode for now (this is used to provide services to Atom, it's not useful for humans).
 
 ## Recommended Atom packages
