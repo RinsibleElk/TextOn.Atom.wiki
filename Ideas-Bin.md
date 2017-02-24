@@ -78,3 +78,7 @@ The main question is what we do about variables and attributes when we do stats.
 ## Generate variable/attribute
 
 Suppose you have a syntax error and you actually do want that variable. Or you've copy-pasted some text in and it had variables in it. You could highlight a variable and do some command or something and it makes the variable for you?
+
+## Extra Colorizations for {||}
+
+I could shade any raw text inside a {||} a bit grey? Might this make it a bit clearer that this is doing something? Can I do this in the grammar only?
