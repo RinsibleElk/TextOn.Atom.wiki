@@ -6,7 +6,6 @@
 - Make sure you have the Node.js package manager (npm) installed.
 - Make sure you have the Atom package manager (apm) installed. This can be done using "Window: Install Shell Commands" from within the UI.
 - jquery (npm install jquery)
-- react-for-atom (npm install react-for-atom)
 - atom-space-pen-views (npm install atom-space-pen-views)
 - event-kit (npm install event-kit)
 - linter (apm install linter)
