@@ -7,6 +7,7 @@
 - Make sure you have the Atom package manager (apm) installed. This can be done using "Window: Install Shell Commands" from within the UI.
 - jquery (npm install jquery)
 - jquery-ui (npm install jquery-ui)
+- request-promise (npm install request-promise)
 - atom-space-pen-views (npm install atom-space-pen-views)
 - event-kit (npm install event-kit)
 - linter (apm install linter)
