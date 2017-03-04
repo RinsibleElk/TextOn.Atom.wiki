@@ -8,8 +8,6 @@
 - etch (npm install etch)
 - request (npm install request)
 - request-promise (npm install request-promise)
-- atom-space-pen-views (npm install atom-space-pen-views)
-- event-kit (npm install event-kit)
 - linter (apm install linter)
 
 ## Setup
