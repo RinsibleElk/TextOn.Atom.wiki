@@ -5,8 +5,10 @@
 - TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
 - Make sure you have the Node.js package manager (npm) installed.
 - Make sure you have the Atom package manager (apm) installed. This can be done using "Window: Install Shell Commands" from within the UI.
+- fuzzaldrin (npm install fuzzaldrin)
 - etch (npm install etch)
-- request (npm install request)
+- request (npm install request@2.79.0)
+--- the specific version here is because i think there's a bug in 2.80.0 but i don't know...
 - request-promise (npm install request-promise)
 - linter (apm install linter)
 
