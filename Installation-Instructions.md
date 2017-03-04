@@ -5,8 +5,7 @@
 - TextOn.Atom (during development Oliver/Jonas will provide binaries to users directly and a directory with the package)
 - Make sure you have the Node.js package manager (npm) installed.
 - Make sure you have the Atom package manager (apm) installed. This can be done using "Window: Install Shell Commands" from within the UI.
-- jquery (npm install jquery)
-- jquery-ui (npm install jquery-ui)
+- etch (npm install etch)
 - request (npm install request)
 - request-promise (npm install request-promise)
 - atom-space-pen-views (npm install atom-space-pen-views)
