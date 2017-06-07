@@ -125,7 +125,7 @@ For example, we could show it like this, but then when collapsed things are not 
 
   - Do nothing, but updates to broken scripts won't update the tree, so it'll get stale. Some of the links will stop working effectively. (This is approximately the behaviour of the Generator pane.)
 
-- How do we cope when the panel is not wide enough to show the contents of the sentence (probably very common)?
+- How do we cope when the panel is not wide enough to show the contents of the sentence (probably very common)? Bit difficult to illustrate in markdown but here's a possibility, just using .. for truncation. Or we could just add a horizontal scrollbar?
 
     | |
     |:--|
