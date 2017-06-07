@@ -124,3 +124,11 @@ For example, we could show it like this, but then when collapsed things are not 
   - Temporarily switch out the panel contents for a list of links to the errors, to help the user cycle through and fix up? (Not a fan of this - duplicates linter functionality [poorly], and probably feels horrendous.)
 
   - Do nothing, but updates to broken scripts won't update the tree, so it'll get stale. Some of the links will stop working effectively. (This is approximately the behaviour of the Generator pane.)
+
+- How do we cope when the panel is not wide enough to show the contents of the sentence (probably very common)?
+
+    | v Choice                |
+    |   So you live in $City..|
+    |   Hi $City-dweller, ho..|
+    | > Choice                |
+
