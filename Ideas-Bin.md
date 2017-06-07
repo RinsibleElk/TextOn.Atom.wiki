@@ -128,7 +128,7 @@ For example, we could show it like this, but then when collapsed things are not 
 - How do we cope when the panel is not wide enough to show the contents of the sentence (probably very common)?
 
     | |
-    |:-:|
+    |:--|
     | v Choice                 |
     |   So you live in $City.. |
     |   Hi $City-dweller, ho.. |
