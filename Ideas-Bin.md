@@ -109,20 +109,18 @@ For example, we could show it like this, but then when collapsed things are not 
 
 - How do we show the effect that attributes have?
 
--- One example idea I had is we could pick colours for the different attribute values and have like a little blobby square on the right next to the (potentially truncated) sentence.
-
--- Another idea is we could have the form at the top as before, but this time, we default to having blank (no filter) in all the values. As you fill out the form, it actually filters the tree.
+  - Main idea is we could have the form at the top as before, but this time, we default to having blank (no filter) in all the values. As you fill out the form, it actually filters the tree.
 
 - How do we show the effect that variables have?
 
--- Don't bother?
+  - Don't bother?
 
--- Allow users to fill those in too and do the replacement?
+  - Allow users to fill those in too and do the replacement?
 
 - How do we deal with syntax errors?
 
   - Temporarily render the tree read-only, while the user uses the regular linter features to fix their shit?
 
-  - Temporarily switch out the panel contents for a list of links to the errors, to help the user cycle through and fix up?
+  - Temporarily switch out the panel contents for a list of links to the errors, to help the user cycle through and fix up? (Not a fan of this - duplicates linter functionality [poorly], and probably feels horrendous.)
 
   - Do nothing, but updates to broken scripts won't update the tree, so it'll get stale. Some of the links will stop working effectively. (This is approximately the behaviour of the Generator pane.)
