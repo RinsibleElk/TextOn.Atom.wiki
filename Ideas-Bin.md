@@ -121,8 +121,8 @@ For example, we could show it like this, but then when collapsed things are not 
 
 - How do we deal with syntax errors?
 
--- Temporarily render the tree read-only, while the user uses the regular linter features to fix their shit?
+  - Temporarily render the tree read-only, while the user uses the regular linter features to fix their shit?
 
--- Temporarily switch out the panel contents for a list of links to the errors, to help the user cycle through and fix up?
+  - Temporarily switch out the panel contents for a list of links to the errors, to help the user cycle through and fix up?
 
--- Do nothing, but updates to broken scripts won't update the tree, so it'll get stale. Some of the links will stop working effectively. (This is approximately the behaviour of the Generator pane.)
+  - Do nothing, but updates to broken scripts won't update the tree, so it'll get stale. Some of the links will stop working effectively. (This is approximately the behaviour of the Generator pane.)
