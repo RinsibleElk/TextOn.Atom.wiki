@@ -97,19 +97,19 @@ Can we provide the user with a slightly more user-friendly, read-only view into 
 
 ### Issues
 
-#### What do we show for Choice/Sequential?
+- What do we show for Choice/Sequential?
 
 I.e. for example, if we show it like this:
-> Choice
-v Choice
-  > First sentence.
-  > Second sentence.
-> Sequential
-That might not look so great.
 
-2. How do we show the effect that attributes have?
-a. One example idea I had is we could pick colours for the different attribute values and have like a little blobby square on the right next to the (potentially truncated) sentence.
-b. Another idea is we could have the form at the top as before, but this time, we default to having blank (no filter) in all the values. As you fill out the form, it actually filters the tree.
+    > Choice
+    v Choice
+        > First sentence.
+        > Second sentence.
+    > Sequential
+
+- How do we show the effect that attributes have?
+-- One example idea I had is we could pick colours for the different attribute values and have like a little blobby square on the right next to the (potentially truncated) sentence.
+-- Another idea is we could have the form at the top as before, but this time, we default to having blank (no filter) in all the values. As you fill out the form, it actually filters the tree.
 
 3. How do we show the effect that variables have?
 a. Don't bother?
