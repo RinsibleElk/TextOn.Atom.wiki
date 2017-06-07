@@ -94,6 +94,8 @@ Can we provide the user with a slightly more user-friendly, read-only view into 
 - It would update automatically when you switch file or as you type.
 - Every element would be a link back into the main script(s).
 - It would maintain a cache trying to remember your preferences for which elements should be expanded (per file) and try to guess what you mean when you add new items (non-easy but I guess it might work).
+- (?) Eventually, stats could be generated on the fly and output as a little 3 line summary at the bottom - this might play nicely if we choose to implement attribute filters on the browser view, so that e.g. it only displays the stuff you've filtered in, and maybe does the variable replacements if specified and so on. You could specify a set of attributes and then check the stats and edit if the stats don't look too good.
+- (?) Tool tip on hover over of a line to show what attribute filter, if any, is applied to the element.
 
 ### Issues
 
