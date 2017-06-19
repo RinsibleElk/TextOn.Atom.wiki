@@ -136,3 +136,12 @@ For example, we could show it like this, but then when collapsed things are not 
     |   Hi $City-dweller, ho.. |
     | > Choice                 |
 
+## Private Functions
+
+Ability to specify some functions as "private".
+
+Functionality:
+- Users would not be able to "generate" these functions. (Helpful error dialog if they try?)
+- They would not show up on the browser?
+- Should they be "inlined" into the compilation tree? (This would mean that when browsing you wouldn't see the names of the functions you'd just see the sequence that it maps to.)
+
