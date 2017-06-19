@@ -140,6 +140,8 @@ For example, we could show it like this, but then when collapsed things are not 
 
 Ability to specify some functions as "private".
 
+A private function would only be visible and referable from within the same file. 
+
 Functionality:
 - Users would not be able to "generate" these functions. (Helpful error dialog if they try?)
 - They would not show up on the browser?
