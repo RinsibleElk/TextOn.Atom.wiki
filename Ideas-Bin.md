@@ -146,4 +146,5 @@ Functionality:
 - Users would not be able to "generate" these functions. (Helpful error dialog if they try?)
 - They would not show up on the browser?
 - Should they be "inlined" into the compilation tree? (This would mean that when browsing you wouldn't see the names of the functions you'd just see the sequence that it maps to.)
+- Private functions should be local to the source file in which they are found.
 
