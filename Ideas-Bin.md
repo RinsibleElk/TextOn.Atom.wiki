@@ -154,6 +154,7 @@ Idea would be if there's a library of useful variables and attributes, you could
 
 Example syntax:
 
+```
 file1.texton:
     @var $Country = "Which country?" {
         "Canada"
@@ -163,5 +164,6 @@ file2.texton:
     @var @extend $Country {
         "Papua New Guinea"
     }
+```
 
 Just an idea. Not sure yet... Perhaps wait until there's concrete need for something of this nature.
