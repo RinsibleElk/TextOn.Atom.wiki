@@ -161,6 +161,7 @@ file1.texton:
         "Japan"
     }
 file2.texton:
+    #include "file1.texton"
     @var @extend $Country {
         "Papua New Guinea"
     }
