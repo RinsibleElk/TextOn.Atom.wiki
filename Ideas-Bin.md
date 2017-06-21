@@ -148,3 +148,20 @@ Functionality:
 - Should they be "inlined" into the compilation tree? (This would mean that when browsing you wouldn't see the names of the functions you'd just see the sequence that it maps to.)
 - Private functions should be local to the source file in which they are found.
 
+## Extend variables and attributes in other files.
+
+Idea would be if there's a library of useful variables and attributes, you could extend the variable or attribute to add new suggestions.
+
+Example syntax:
+
+file1.texton:
+    @var $Country = "Which country?" {
+        "Canada"
+        "Japan"
+    }
+file2.texton:
+    @var @extend $Country {
+        "Papua New Guinea"
+    }
+
+Just an idea. Not sure yet... Perhaps wait until there's concrete need for something of this nature.
